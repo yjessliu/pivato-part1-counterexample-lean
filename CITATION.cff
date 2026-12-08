@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "AI-generated formalization; please cite the repository."
+title: "Part 1 of Pivato's conjecture on quasigroup cellular automata is false: Lean 4 formalization"
+authors:
+  - name: "Claude (Anthropic)"
+  - family-names: "Liu"
+    given-names: "Jessica"
+    affiliation: "CUNY Graduate Center"
+license: Apache-2.0
+repository-code: "https://github.com/yjessliu/pivato-part1-counterexample-lean"
