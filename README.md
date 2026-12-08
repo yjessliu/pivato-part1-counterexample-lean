@@ -147,7 +147,7 @@ These are Lean's three standard axioms only: no `sorry`, no `native_decide` and 
 | `Support.lean` | full support |
 | `Main.lean` | the two main theorems |
 
-## Deviations from the AI-generated note
+## Deviations from the note
 
 The formalization follows the construction in the note (see Credits) with these changes. None of them changes the
 theorem.
@@ -165,8 +165,8 @@ theorem.
 
 ## Credits
 
-The construction is from the AI-generated note "Ergodic invariant measures of full support on Ledrappier's three-dot
-shift that are not Haar…" (not yet publicly posted), Section "Pivato's conjecture, part 1: a counterexample".
+The construction is from the note "Ergodic invariant measures of full support on Ledrappier's three-dot
+shift that are not Haar", aiXiv:2612.02578 (https://aixiv.online/abs/2612.02578), Section "Pivato's conjecture, part 1: a counterexample".
 
 ## Use of generative AI
 
